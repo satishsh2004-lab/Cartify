@@ -1,135 +1,140 @@
-Cartify – AI-Integrated Full Stack E-Commerce Web Application
+# 🛒 Cartify – AI-Integrated E-Commerce Website
 
+Welcome to **Cartify**! This project is a full-stack e-commerce web application developed using React.js, Django REST Framework, and MySQL. It provides a smooth online shopping experience with product browsing, cart management, secure authentication, payment integration, order tracking, and chatbot assistance.
 
+## 🚀 Features
 
-Cartify is a full-stack e-commerce web application developed using React.js, Django REST Framework, and MySQL. It provides an online shopping experience with product browsing, user authentication, shopping cart, wishlist, order management, payment integration, and chatbot assistance.
+- 🔐 User registration and login with JWT authentication
+- 🛍️ Product browsing and product details
+- 🔎 Product search and category filtering
+- ↕️ Price sorting and pagination
+- 🛒 Shopping cart management
+- ❤️ Wishlist functionality
+- 💳 Razorpay payment integration
+- 💵 Cash on Delivery (COD)
+- 🎟️ Coupon codes and discount management
+- 📦 Order placement and order tracking
+- 🧾 PDF invoice generation and download
+- 🤖 Interactive chatbot assistance
+- 🛠️ Admin order and coupon management
+- 📱 Responsive design for desktop, tablet, and mobile
 
-## Features
+## 🧰 Technologies Used
 
-# Customer Features
-\- User registration and login with JWT authentication.
-\- Browse and search products.
-\- Filter products by category.
-\- Sort products by price.
-\- Product pagination and product details.
-\- Add products to cart and wishlist.
-\- Secure checkout process.
-\- Cash on Delivery (COD) and Razorpay payment integration.
-\- Apply coupon codes and receive discounts.
-\- View order history and track orders.
-\- Download PDF invoices.
-\- Interactive chatbot assistance.
+**Frontend**
+- React.js
+- JavaScript
+- HTML5
+- CSS3
+- Axios
+- React Router
 
-# Admin Features
-\- Manage customer orders.
-\- Update order status.
-\- Manage coupons and discounts.
-\- Manage products and categories through the backend.
+**Backend**
+- Python
+- Django
+- Django REST Framework
+- MySQL
+- JWT Authentication
 
-# Additional Features
-\- Responsive user interface for desktop, tablet, and mobile.
-\- Product images sourced through Unsplash API with attribution information.
-\- REST API architecture.
-\- PDF invoice generation using ReportLab.
+**APIs & Tools**
+- Razorpay Payment Gateway
+- Unsplash API
+- ReportLab
+- Git and GitHub
+- VS Code
 
-# Technologies Used
-"Frontend"
-\- React.js
-\- JavaScript
-\- HTML5
-\- CSS3
-\- Axios
-\- React Router
+## 📸 Screenshots
 
-"Backend"
-\- Python
-\- Django
-\- Django REST Framework
-\- MySQL
-\- JWT Authentication
+Screenshots of the Cartify application will be added here.
 
-"Integrations and Tools"
-\- Razorpay Payment Gateway
-\- Unsplash API
-\- ReportLab
-\- Git and GitHub
-\- VS Code
+## 🏗️ Project Structure
 
-# Project Structure
+```text
 Cartify/
+│
 ├── backend/
 │   ├── accounts/
 │   ├── chatbot/
 │   ├── config/
 │   ├── orders/
 │   ├── products/
-│   ├── manage.py
-│   └── requirements.txt
+│   └── manage.py
+│
 ├── frontend/
 │   ├── public/
-│   ├── src/
-│   │   ├── auth/
-│   │   ├── components/
-│   │   ├── services/
-│   │   ├── App.jsx
-│   │   └── main.jsx
-│   ├── package.json
-│   └── vite.config.js
+│   └── src/
+│       ├── auth/
+│       ├── components/
+│       ├── services/
+│       ├── App.jsx
+│       └── main.jsx
+│
 ├── .env.example
 ├── .gitignore
 └── README.md
+```
 
-# Installation and Setup
-1. Clone the Repository
-bash
+## ⚙️ Installation and Setup
+
+### 1. Clone the Repository
+
+```bash
 git clone https://github.com/satishsh2004-lab/Cartify.git
 cd Cartify
+```
 
-2. Backend Setup
-bash
+### 2. Backend Setup
+
+```bash
 cd backend
 python -m venv venv
-venv\\Scripts\\activate
-pip install -r requirements.txt
+venv\Scripts\activate
+```
 
-Configure the required environment variables using the `.env.example` template.
+Install the required Python packages and configure your MySQL database and environment variables.
 
-Create the MySQL database and configure your database credentials.
+Run database migrations:
 
-Run migrations:
-bash
+```bash
 python manage.py migrate
-Start the Django server:
+```
 
-bash
+Start the backend:
+
+```bash
 python manage.py runserver
+```
 
-Backend URL: http://127.0.0.1:8000/
+### 3. Frontend Setup
 
-3. Frontend Setup
 Open another terminal:
-bash
-cd Cartify\\frontend
+
+```bash
+cd Cartify/frontend
 npm install
 npm run dev
+```
 
-Frontend URL: http://localhost:5173/
+Open the frontend at:
 
-# Database
+http://localhost:5173/
 
-Cartify uses MySQL for storing application data, including users, products, orders, and related information.
+## 🔮 Future Enhancements
 
-# Future Enhancements
+- ☁️ AWS deployment
+- 📊 Advanced analytics and reporting
+- ✨ Improved product recommendations
+- 🤖 Enhanced chatbot capabilities
 
-\- Deploy the application to AWS.
-\- Improve product recommendation capabilities.
-\- Enhance chatbot functionality.
-\- Add additional payment options.
-\- Implement advanced analytics and reporting.
+## 👨‍💻 Developer
 
-# Developer
+**Satish Hittalamani**
 
-Developed by: Satish Hittalamani
-GitHub:https://github.com/satishsh2004-lab
+- GitHub: [satishsh2004-lab](https://github.com/satishsh2004-lab)
+- Project Repository: [Cartify](https://github.com/satishsh2004-lab/Cartify)
 
-""Cartify – A full-stack e-commerce project built to provide a seamless online shopping experience.""
+---
+
+⭐ If you find this project interesting, consider giving the repository a star!
+
+**Cartify – Simplifying Your Online Shopping Experience.**
