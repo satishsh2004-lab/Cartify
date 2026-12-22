@@ -1,0 +1,48 @@
+
+# Python
+__pycache__/
+*.py[cod]
+*.log
+.pytest_cache/
+
+# Virtual environments
+venv/
+.venv/
+env/
+
+# Environment variables
+.env
+.env.*
+!.env.example
+
+# Django
+staticfiles/
+media/
+db.sqlite3
+
+# React / Node
+node_modules/
+dist/
+build/
+
+# Temporary files
+cartify_unsplash_review/
+*.tmp
+*.bak
+*.old
+
+# IDE
+.vscode/
+.idea/
+
+# Windows
+Thumbs.db
+.DS_Store
+
+# Temporary Cartify image review and export files
+backend/cartify_image_review/
+backend/cartify_500_products_unique_image_urls.xlsx
+backend/cartify_products_export.csv
+backend/cartify_unsplash_update_report_*.csv
+backend/openverse_image_candidates.xlsx
+backend/test_gemini.py

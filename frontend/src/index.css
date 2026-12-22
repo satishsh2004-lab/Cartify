@@ -1,0 +1,83 @@
+
+/* ==============================
+   GLOBAL RESET
+================================ */
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background: var(--app-bg, #f5f7fb);
+  color: var(--app-text, #1f2937);
+  min-width: 320px;
+  transition: background 0.3s ease, color 0.3s ease;
+}
+
+/* ==============================
+   ROOT
+================================ */
+
+#root {
+  width: 100%;
+  min-height: 100vh;
+}
+
+/* ==============================
+   LINKS
+================================ */
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+/* ==============================
+   FORM ELEMENTS
+================================ */
+
+button,
+input,
+select,
+textarea {
+  font: inherit;
+}
+
+button {
+  cursor: pointer;
+}
+
+/* ==============================
+   ACCESSIBILITY
+================================ */
+
+button:focus-visible,
+a:focus-visible,
+input:focus-visible,
+select:focus-visible,
+textarea:focus-visible {
+  outline: 2px solid #6366f1;
+  outline-offset: 3px;
+}
+
+/* ==============================
+   REDUCED MOTION
+================================ */
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    scroll-behavior: auto !important;
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
